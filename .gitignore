@@ -1,0 +1,41 @@
+# Data files (download separately - see README for source)
+ungraph.txt
+relabel_graph.txt
+relabel_groundtruth.txt
+top5000_graph.txt
+top5000_groundtruth.txt
+all.cmty.txt
+groundtruth.txt
+graph.txt
+slpa_communities.json
+combined_evaluation_results.json
+
+# Compiled binary
+evaluation_pipeline
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.env
+
+# macOS
+.DS_Store
+
+# Logs and output
+*.log
+results/
+
+# IDE
+.vscode/
+.idea/
